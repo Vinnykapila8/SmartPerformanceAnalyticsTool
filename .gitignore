@@ -1,0 +1,31 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Java compiled files
+*.class
+target/
+bin/
+out/
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Local database backups
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+
+
+.env
+.env.*
+!.env.example
+config.bat
+config.local.bat
